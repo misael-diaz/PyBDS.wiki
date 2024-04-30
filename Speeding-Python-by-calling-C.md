@@ -1,0 +1,1 @@
+Here's an interesting [article](https://medium.com/spikelab/calling-c-functions-from-python-104e609f2804) that shows how to call C from Python for speeding up your numeric code
